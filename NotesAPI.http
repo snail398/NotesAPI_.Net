@@ -1,0 +1,40 @@
+@NotesAPI_HostAddress = http://localhost:5274
+
+### Получить все заметки
+GET {{NotesAPI_HostAddress}}/notes?page=1&pageSize=1
+Accept: application/json
+
+###
+
+### Получить заметку по id
+GET {{NotesAPI_HostAddress}}/notes/1
+Accept: application/json
+
+###
+
+### Создать заметку
+POST {{NotesAPI_HostAddress}}/notes
+Content-Type: application/json
+
+{
+  "title": "Первая заметка",
+  "content": "Текст моей первой заметки"
+}
+
+###
+
+### Обновить заметку
+PUT {{NotesAPI_HostAddress}}/notes/1
+Content-Type: application/json
+
+{
+  "title": "Обновленная заметка",
+  "content": "Обновленный текст заметки"
+}
+
+###
+
+### Удалить заметку
+DELETE {{NotesAPI_HostAddress}}/notes/1
+
+###
